@@ -1,0 +1,5 @@
+quantization,phase,gpu_speedup
+Q4,Prefill,17.308358448332537
+Q4,Decode,2.0498634297750606
+Q8,Prefill,5.836176302578081
+Q8,Decode,1.4077807684894652
