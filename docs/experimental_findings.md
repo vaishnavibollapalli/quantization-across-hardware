@@ -15,13 +15,18 @@ KV cache: FP16
 | Q8_0 | CPU | 35.10 +/- 3.65 | 6.86 +/- 1.26 |
 | Q8_0 | GPU | 204.88 +/- 7.12 | 9.66 +/- 1.09 |
 
-GPU acceleration improved mean throughput in every
-matched comparison. Q4 achieved a 17.31x prefill
-speedup and a 2.05x decoding speedup.
+GPU acceleration improved *observed mean* throughput in every
+matched comparison. The observed ratios of sample means for Q4
+were 17.31x for prefill and 2.05x for decoding. These are not
+confidence bounds or guaranteed speedups.
 
-The Q4 GPU prefill result exhibited substantial variability.
-These measurements do not independently establish the
-underlying hardware bottleneck.
+The Q4 GPU prefill result was **287.50 +/- 88.24 tokens/s**;
+the standard deviation is about 30.7% of the sample mean.
+With only three repetitions per configuration, mean ratios can be
+sensitive to run-to-run variation; there is insufficient evidence
+for robust statistical significance or equivalence conclusions.
+These measurements do not independently establish an underlying
+hardware bottleneck.
 
 ## 2. Model Storage
 
